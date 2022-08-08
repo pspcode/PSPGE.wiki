@@ -36,7 +36,7 @@ the type of shaders used in **PSPGE** is the [GLSL](https://pt.wikipedia.org/wik
 ```
 2. in the class you extended the **Application** class, go to the render( ) method and follow these steps:
 ```java
-    // create create an instance of your shader
+    // create an instance of your shader
     private Shader defaultShader;
 
     public void render() {
