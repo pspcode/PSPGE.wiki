@@ -112,3 +112,13 @@ The graphic **texture**, is the line and the volume, is also a **visual element*
 - 🎮 **Textures for Sprites**         
 
 
+   
+| System | Sprite Hardware | Introduced | Sprites on Screen | Sprites on Line | Max. texels on line | Texture width | Texture height |
+|--|--|--|--|--|--|--|--|
+| [Amstrad Plus](https://en.wikipedia.org/wiki/Amstrad_CPC) | | 1990 | 16 | 16 | ? | 16 | 16
+| [Atari 2600](https://en.wikipedia.org/wiki/Atari_2600) | [TIA](https://en.wikipedia.org/wiki/Television_Interface_Adapter) | 1977 | 5 | 5 | 19 | 16 | 16
+| [Atari 8-bit family](https://en.wikipedia.org/wiki/Atari_8-bit_family) | [GTIA](https://en.wikipedia.org/wiki/CTIA_and_GTIA)/[ANTIC](https://en.wikipedia.org/wiki/ANTIC) | 1979 | 8 | 8 | 40 | 16 | 16
+| [Game Boy Advance](https://en.wikipedia.org/wiki/Game_Boy_Advance) | Integrated PPU | 2001 | 128 | 128 | 1910 | 8, 16, 32, 64 | 8, 16, 32, 64
+| [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) | [VIC-II](https://en.wikipedia.org/wiki/MOS_Technology_VIC-II) | 1982 | 8 | 8 | 96, 120 | 16 | 16
+
+
