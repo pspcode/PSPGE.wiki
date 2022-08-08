@@ -1,5 +1,5 @@
 
-![pspcode](https://cdn.discordapp.com/icons/1004161964894859444/1c62963e391af85dc286ebfe6d0d240a.png?size=800x900)
+![pspcode](https://cdn.discordapp.com/attachments/1001900000726491278/1006306159428382750/1659992474170.png)
 
 ## :video_game: PSPGE Info
 Owner: [@voidzzw999](https://github.com/voidzzw999)       
