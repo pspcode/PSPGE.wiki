@@ -111,7 +111,7 @@ The graphic **texture**, is the line and the volume, is also a **visual element*
 
 - 🎮 **Textures for Sprites**         
 
-
+![spritemath](https://cdn.discordapp.com/attachments/1001900000726491278/1006305188077904053/1659992230639.png)
    
 | System | Sprite Hardware | Introduced | Sprites on Screen | Sprites on Line | Max. texels on line | Texture width | Texture height |
 |--|--|--|--|--|--|--|--|
