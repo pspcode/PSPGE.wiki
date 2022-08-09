@@ -55,7 +55,7 @@ public class ApplicationMain {
     public static void main(String[] args) {
                                            // add here the information of your game
                                            // like width, height and title
-        new LwjglApplication(new AppConfig(1280, 720, "Hello PSPGE!"));
+        new LwjglApplication(new LwjglConfig(1280, 720, "Hello PSPGE!"));
     }
 }
 ```
