@@ -42,8 +42,9 @@ the type of shaders used in **PSPGE** is the [GLSL](https://pt.wikipedia.org/wik
     public void render() {
         // initialize shader       // put the path where your shader is
         defaultShader = new Shader(filepath);
-        // compile the shader
-        defaultShader.compile();       
+        // use the shader
+        defaultShader.use();       
+// the use() method is triggered through the shader ID.
     }
 ```
 ```glsl
